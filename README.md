@@ -10,6 +10,16 @@ Check out our [manuscript](https://arxiv.org/abs/2310.03842) on the *arXiv*!
 - Colab Notebook: [Link](https://colab.research.google.com/drive/1u0i-LBog_lvQ5YRKs7QLKh_RtI-tV8qM?usp=sharing)
 - Nature Biotechnology: [Link](https://www.nature.com/articles/s41587-025-02761-2)
 
+# Installation
+To set up the environment, you need to have Conda installed. Then, you can create the environment using the provided `environment.yml` file:
+```bash
+conda env create -f environment.yml
+```
+After the environment is created, activate it:
+```bash
+conda activate pepmlm
+```
+
 # Load Model
 ```
 # Load model directly

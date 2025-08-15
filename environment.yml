@@ -1,0 +1,12 @@
+name: pepmlm
+channels:
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.9
+  - pytorch
+  - transformers
+  - pandas
+  - numpy
+  - wandb
+  - sentencepiece
